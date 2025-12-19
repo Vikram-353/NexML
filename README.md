@@ -2,6 +2,8 @@
 
 A web-based, no-code Machine Learning pipeline builder that allows users to create and run simple ML workflows without writing any code. Built with React, TypeScript, and modern ML libraries. Features a beautiful, modern UI with dark/light theme support and comprehensive result reporting.
 
+🔗 **Live App**: [Click here to try it out](https://nexml.netlify.app/)
+
 ## Features
 
 ### Core Functionality
